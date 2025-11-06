@@ -1,0 +1,59 @@
+# ===== SENSITIVE WORK PRODUCT =====
+# Keep these files locally only - DO NOT commit to GitHub
+BLM_Mine_Permitting_2025_Analysis.md
+briefs/
+*.backup
+*.local
+
+# ===== CREDENTIALS & SECRETS =====
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets/
+credentials/
+
+# ===== CONFIGURATION =====
+.claude/
+.claude/settings.local.json
+ai-config-legal.sh
+local-config.sh
+
+# ===== SYSTEM FILES =====
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+*.swp
+*.swo
+*~
+.tmp
+tmp/
+temp/
+
+# ===== IDE & EDITOR =====
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vim/
+.emacs.d/
+
+# ===== BUILD & LOGS =====
+build/
+dist/
+*.log
+*.err
+npm-debug.log*
+yarn-debug.log*
+
+# ===== DEPENDENCIES =====
+node_modules/
+.bundle/
+vendor/
+
+# ===== MISCELLANEOUS =====
+.cache/
+.history/
+*.orig
